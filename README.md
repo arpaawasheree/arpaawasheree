@@ -3,7 +3,7 @@
 ---
 <h2>Hi 👋, I'm Arva Al Ghifari!</h2>
 
-A student of SMA Negeri 3 Surakarta who really likes coding and I also started to learn and improve new things about it, such as informatics and much more
+A student of SMA Negeri 3 Surakarta who really likes informatics, math, and I also started to learn and improve new things about it :) 
 
 ### About Me
 - ⚡ Fun Fact: Indomie Rendang Lovers
